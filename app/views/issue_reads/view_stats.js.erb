@@ -1,0 +1,11 @@
+$('#ui-dialog-issue-view-stats').remove();
+var $dialog = $('<div id="ui-dialog-issue-view-stats" title="<%= j l(:views_statistics) %>"></div>')
+  .append('<%= j render(partial: "issue_reads/issue_view_stats", locals: { issue_reads: @issue_reads }) %>')
+  .appendTo('body');
+if ($.fn.dialog) {
+  $dialog.dialog({
+    modal: true,
+    width: 'auto',
+    buttons: [{ text: '<%= j l(:button_close) %>', click: function(){ $(this).dialog('close'); } }]
+  });
+}

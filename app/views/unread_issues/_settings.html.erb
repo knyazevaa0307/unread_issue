@@ -1,0 +1,11 @@
+<%
+  settings ||= {}
+  # Public global queries (visibility: 2 - everyone)
+  queries = IssueQuery.where(project_id: nil, visibility: 2).order(:name).pluck(:name, :id)
+  queries = [['---', nil]] + queries
+%>
+
+<p>
+  <label><%= l('unread_issues.settings_label_assigned_issues') %>:</label>
+  <%= select_tag 'settings[assigned_issues]', options_for_select(queries, settings['assigned_issues']) %>
+</p>

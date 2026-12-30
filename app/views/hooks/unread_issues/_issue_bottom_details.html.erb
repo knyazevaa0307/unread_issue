@@ -1,0 +1,9 @@
+<% if @issue.present? && User.current.allowed_to?(:view_issue_view_stats, @issue.project) %>
+  <div class="contextual">
+    <%= link_to l(:views_statistics),
+          issue_view_stats_path(@issue),
+          data: { turbo: false },
+          remote: true,
+          class: 'icon icon-magnifier' %>
+  </div>
+<% end %>

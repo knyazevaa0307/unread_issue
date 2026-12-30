@@ -1,0 +1,12 @@
+# English strings go here for Rails i18n
+en:
+  my_issues_on_my_page: "My issues"
+  unread_issues_label_filter_unread: 'Unread'
+  unread_issues_label_filter_updated: 'Unread changes'
+  unread_issues:
+    settings_label_assigned_issues: 'Query that defines all issues on user'
+
+  permission_view_issue_view_stats: "View list of users who viewed issue"
+  views_statistics: "Views statistics"
+  label_unread_issues_employee: "Employee"
+  label_unread_issues_last_viewed_date: "Last viewed on"
